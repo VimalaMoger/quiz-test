@@ -2,12 +2,12 @@
 
 **Multiple-Choice Questions Quiz**
 
+![Trivia Game Logo](asset/quiz_logo.png)
 
-![quiz_logo.png](asset/quiz_logo.png)
+## How It Works
 
-
-- Two instance variables defined inside __init__() method of Question class 
-- Using Question object, question and answer is extracted from the data file using an index.
-- Stored in a question pool list from which each question is displayed to the user
-- QuizBrain class handles all the logic, including generating the next question, checking whether a question already exists, validating the user's answer, and displaying the total score.
-- Finally, invoking class instance methods from main.py
+- **`Question` Class:** Defines the `question`, `answer`, and `choices` attributes in the `__init__()` method to represent a single trivia item.
+- **Data Loading:** Iterates through the data file to extract each question, correct answer, and list of choices into `Question` objects.
+- **Question Pool:** Stores all `Question` objects in a `question_pool` list, which serves questions to the user one at a time.
+- **`QuizBrain` Class:** Manages the core game logic, including displaying the next question, checking if unasked questions remain, validating user answers, and tracking the score.
+- **Entry Point:** Starts the game by invoking `play_quiz()` from `main.py`.

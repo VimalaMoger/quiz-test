@@ -2,7 +2,7 @@
 class Question:
     """Represents a single trivia question along with its correct answer and choices."""
 
-    def __init__(self, question, answer, choices = None):
+    def __init__(self, question, answer, choices):
         # Store the question text
         self.question = question
         # Store the correct answer string

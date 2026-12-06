@@ -43,8 +43,8 @@ class QuizBrain:
             print(f"Thanks for playing! Final score: {self.score}/{self.question_number - 1}")
             self.exit_game()
 
-        resolved_answer = option_map.get(formatted_input)
-        if resolved_answer == actual_answer.lower():
+        resolved_answer = option_map.get(formatted_input, formatted_input)  # checks both letter and text
+        if resolved_answer == actual_answer.strip().lower():
             self.score += 1
             print("You got it right!")
         else:
